@@ -364,7 +364,7 @@
 			repositoryURL = "https://github.com/apple/swift-http-types.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 1.5.1;
+				minimumVersion = 1.9.0;
 			};
 		};
 		E46536272EAD5CE5000ABB0F /* XCRemoteSwiftPackageReference "FileWatcher" */ = {
